@@ -1,19 +1,26 @@
 
 For more details about:
 
-1- Milestone description:https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Milestone
+Manual:                                       https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Manual
+Description and-Purpose:           https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Description--and-Purpose
 
-2- OTFS Mathematical Equation: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/OTFS-Mathematical-Equation
+Milestone description:                [https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Milestone)[Milestone](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Milestone)
+Milestone 1: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/Milestone%201.pdf
+Milestone 2: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/Milestone%202.pdf
+Milestone 3: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/OTFS-Milestone%204.pptm
+Milestone 4: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/Milestone%203.pdf
 
-3- Description--and-Purpose: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Description--and-Purpose
+OTFS Mathematical Equation:   https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/OTFS-Mathematical-Equation
+Schedule of Labor:                      [https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Schedule-of-Labor)[Schedule-of-Labor](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Schedule-of-Labor)
 
-4- Video Demo: https://kennesawedu-my.sharepoint.com/personal/fhantoul_students_kennesaw_edu/_layouts/15/stream.aspx?
-id=%2Fpersonal%2Ffhantoul%5Fstudents%5Fkennesaw%5Fedu%2FDocuments%2FRecordings%2FMeeting%2D20230415%5F153116%2DMeeting%20Recording%2Emp4&referrer=Teams%2ETEAMS%2DWEB&referrerScenario=p2p%2Dp2p&ga=1
-Schedule of Labor: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Schedule-of-Labor
+Code:                                           [https://github.com/Hantoulifadi/](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System)[OTFS-based-on-OFDM-System](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System)
+OFDM: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/OFDM.mlx
+OTFS: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/blob/main/OTFS.mlx
 
-5- Code: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System
-
-6- Results Plots: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Results
+Results:                                        Results Plots: [https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Results)[Results](https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/Results)
+New-contributors                         https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/New-contributors
+license :                                        https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/license
+References:                                  https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/References
 
 7- New-contributors: https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/New-contributors
 license : https://github.com/Hantoulifadi/OTFS-based-on-OFDM-System/wiki/license
